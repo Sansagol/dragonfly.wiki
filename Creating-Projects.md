@@ -1,4 +1,3 @@
-##Creating Projects##
 For creating projects, the user must have appropriate [project privileges](Project_Privileges).
 
 Next steps need to create a project in Database:
