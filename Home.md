@@ -3,4 +3,4 @@ This wiki describe main features and mechanisms of system.
 #### Logic ####
 1. [Creating projects](Creating-Projects)
 #### Features ####
-1. [Viewbag options](Viebag-parameters)
+1. [Viewbag options](Viewbag-parameters)
