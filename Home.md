@@ -1,3 +1,6 @@
 This wiki describe main features and mechanisms of system.
-###Development###
-1. [Creating project](Creating-Projects)
+### Development ###
+#### Logic ####
+1. [Creating projects](Creating-Projects)
+#### Features ####
+1. [Viewbag options](Viebag-parameters)
